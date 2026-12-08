@@ -14,5 +14,12 @@ export default function KeystaticLayout({
 }: {
   children: ReactNode;
 }) {
-  return <div className="min-h-[100svh] bg-white text-black">{children}</div>;
+  return (
+    <div
+      className="min-h-[100svh] bg-white text-black"
+      style={{ colorScheme: "light" }}
+    >
+      {children}
+    </div>
+  );
 }
