@@ -1,0 +1,12 @@
+{
+  "category": "Backend",
+  "order": 3,
+  "items": [
+    "Django",
+    "Django REST Framework",
+    "FastAPI",
+    "REST API design",
+    "JWT authentication",
+    "role-based access control"
+  ]
+}

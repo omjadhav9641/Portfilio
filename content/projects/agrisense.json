@@ -1,0 +1,26 @@
+{
+  "title": "AgriSense",
+  "period": "Jan 2026",
+  "summary": "Agriculture platform covering soil analysis, crop suitability, fertilizer recommendations, and farm management.",
+  "categories": [
+    "Full Stack"
+  ],
+  "tech": [
+    "React/Next.js",
+    "FastAPI",
+    "MySQL",
+    "Docker"
+  ],
+  "features": [
+    "Soil analysis, crop suitability, fertilizer recommendations, and farm management workflows.",
+    "Multi-role containerized architecture with role-based access control.",
+    "Automated report generation and end-to-end testing across UI, API, and database."
+  ],
+  "role": "Developed the multi-role containerized platform with role-based access control, automated report generation, and testing across UI, API, and MySQL database layers.",
+  "github": "https://github.com/omjadhav9641/AgriSense",
+  "live": "https://agri-sense-khaki.vercel.app/dashboard",
+  "images": [
+    "/projects/agrisense/images/0.png"
+  ],
+  "order": 3
+}

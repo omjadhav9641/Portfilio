@@ -1,69 +1,84 @@
-import Image from "next/image";
+import type { Metadata } from "next";
+import { getPortfolioContent } from "@/lib/content";
+import { PortfolioUIProvider } from "@/lib/portfolio-ui";
+import { LiquidNav } from "@/components/LiquidNav";
+import { CommandPalette } from "@/components/CommandPalette";
+import { Hero } from "@/components/Hero";
+import { About } from "@/components/About";
+import { Skills } from "@/components/Skills";
+import { Projects } from "@/components/Projects";
+import { Experience } from "@/components/Experience";
+import { Certifications } from "@/components/Certifications";
+import { Education } from "@/components/Education";
+import { Contact } from "@/components/Contact";
+import { Footer } from "@/components/Footer";
 
-export default function Home() {
+export async function generateMetadata(): Promise<Metadata> {
+  const { profile } = await getPortfolioContent();
+  const siteTitle = `${profile.shortName || "Om Jadhav"} | Full Stack Developer`;
+  const siteDescription =
+    profile.intro ||
+    `Portfolio of ${profile.name} (${profile.title}) in ${profile.location}.`;
+
+  return {
+    metadataBase: new URL(profile.siteUrl),
+    title: siteTitle,
+    description: siteDescription,
+    openGraph: {
+      type: "website",
+      url: profile.siteUrl,
+      title: siteTitle,
+      description: siteDescription,
+      siteName: profile.shortName || "Om Jadhav",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: siteTitle,
+      description: siteDescription,
+    },
+  };
+}
+
+export default async function Home() {
+  const content = await getPortfolioContent();
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <PortfolioUIProvider>
+      <div className="flex min-h-[100svh] flex-col">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-[12px] focus:bg-btn-primary focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-btn-primary-fg"
+        >
+          Skip to content
+        </a>
+
+        <LiquidNav profile={content.profile} />
+        <CommandPalette
+          profile={content.profile}
+          projects={content.projects}
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+
+        <main id="main-content" className="flex-1">
+          <Hero
+            profile={content.profile}
+            skills={content.skills}
+            projects={content.projects}
+            stats={content.stats}
+          />
+          <About profile={content.profile} />
+          <Skills skills={content.skills} projects={content.projects} />
+          <Projects projects={content.projects} />
+          <Experience experience={content.experience} />
+          <Certifications
+            achievements={content.achievements}
+            certificates={content.certificates}
+          />
+          <Education education={content.profile.education} />
+          <Contact profile={content.profile} />
+        </main>
+
+        <Footer profile={content.profile} />
+      </div>
+    </PortfolioUIProvider>
   );
 }

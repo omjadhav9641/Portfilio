@@ -1,0 +1,28 @@
+{
+  "title": "SkillForge.ai",
+  "period": "May 2026",
+  "summary": "Student placement-prep and career platform.",
+  "categories": [
+    "Full Stack",
+    "DevOps"
+  ],
+  "tech": [
+    "Django REST Framework",
+    "MySQL",
+    "JWT",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "features": [
+    "Multi-service containerized learning platform built with Django REST Framework and MySQL.",
+    "JWT authentication and environment-specific configuration management.",
+    "Automated GitHub Actions CI/CD deployment pipeline reducing manual deployment steps by ~80%."
+  ],
+  "role": "Built and containerized the multi-service learning platform, implemented JWT authentication, managed configuration across environments, and set up the GitHub Actions CI/CD pipeline automating deployment (~80% fewer manual deployment steps).",
+  "github": "https://github.com/omjadhav9641/SkillForge.ai",
+  "live": "https://frontend-rho-azure-38.vercel.app",
+  "images": [
+    "/projects/skillforge-ai/images/0.png"
+  ],
+  "order": 1
+}

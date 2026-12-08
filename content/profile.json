@@ -1,0 +1,30 @@
+{
+  "name": "Om Ashok Jadhav",
+  "shortName": "Om Jadhav",
+  "monogram": "OJ",
+  "brandTagline": "Full Stack · AI",
+  "title": "Software Developer | Full Stack | AI",
+  "rolePhrases": [
+    "Full Stack Developer",
+    "Builder of AI-powered software",
+    "Systems & database enthusiast"
+  ],
+  "availabilityLabel": "Open to SDE Intern / Full Stack roles",
+  "location": "Maharashtra, India",
+  "intro": "Information Technology undergraduate in Maharashtra, India building full-stack web applications, developer analysis tools, and AI-powered systems. Experienced in backend engineering with Django and FastAPI, relational and graph databases, and containerized deployments.",
+  "aboutSummary": "I am Om Ashok Jadhav, an Information Technology undergraduate at Amrutvahini College of Engineering, Sangamner (SPPU), maintaining an 8.83/10 CGPA across my degree. I focus on building dependable backend services, full-stack web platforms, and developer-oriented analysis tools.",
+  "careerGoal": "Seeking Software Developer, SDE Intern, or Full Stack Developer roles where I can contribute to production web applications, backend APIs, and AI-enabled systems while growing alongside strong engineering teams.",
+  "interests": [
+    "Software Development",
+    "Full-Stack Development",
+    "Building Practical Solutions"
+  ],
+  "campusRoleTitle": "Google Student Ambassador (#TeamGemini)",
+  "campusRoleOrg": "Amrutvahini College of Engineering, Sangamner",
+  "campusRolePeriod": "Apr 2026 — Present",
+  "campusRoleSummary": "Representing Google student developer initiatives on campus and writing monthly technical content on \"AI for Students\".",
+  "email": "omjadhav.code@gmail.com",
+  "github": "https://github.com/omjadhav9641",
+  "linkedin": "https://linkedin.com/in/omjadhav9641",
+  "resume": "/resume.pdf"
+}

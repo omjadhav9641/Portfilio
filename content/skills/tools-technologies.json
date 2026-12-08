@@ -1,0 +1,13 @@
+{
+  "category": "Tools & Technologies",
+  "order": 6,
+  "items": [
+    "Docker",
+    "GitHub Actions (CI/CD)",
+    "AWS Fundamentals",
+    "Linux",
+    "Git",
+    "GitHub",
+    "secure coding (Checkmarx Codebashing)"
+  ]
+}

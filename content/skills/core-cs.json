@@ -1,0 +1,11 @@
+{
+  "category": "Core CS",
+  "order": 7,
+  "items": [
+    "Data Structures & Algorithms",
+    "OOP and design",
+    "design patterns",
+    "time/space complexity analysis",
+    "debugging"
+  ]
+}

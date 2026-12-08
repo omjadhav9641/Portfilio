@@ -1,0 +1,23 @@
+{
+  "organization": "Edunet Foundation",
+  "role": "Full Stack Web Development Intern",
+  "type": "Internship",
+  "period": "Jan 2026 — Mar 2026",
+  "location": "Remote",
+  "summary": "Built backend services and REST APIs with Django 5 and MySQL for a multi-tenant application while leading a small team of interns.",
+  "highlights": [
+    "Built backend services and REST APIs with Django 5 and MySQL for a multi-tenant application.",
+    "Tuned database connection pooling for high-concurrency load.",
+    "Reduced query response times by restructuring relational data-access patterns.",
+    "Containerized the application with Docker.",
+    "Led a small team of interns."
+  ],
+  "tech": [
+    "Django 5",
+    "MySQL",
+    "REST APIs",
+    "Docker"
+  ],
+  "order": 2,
+  "published": true
+}

@@ -1,0 +1,29 @@
+{
+  "title": "CodeGenGuard",
+  "period": "2026 · Team Project",
+  "summary": "Codebase understanding and analysis platform.",
+  "categories": [
+    "AI & ML",
+    "Full Stack"
+  ],
+  "tech": [
+    "Python",
+    "FastAPI",
+    "Tree-sitter",
+    "Neo4j",
+    "XGBoost",
+    "RAG"
+  ],
+  "features": [
+    "Parses repositories with Tree-sitter into dependency and call graphs stored in Neo4j.",
+    "Analyzes Git history for churn and contributor patterns.",
+    "Predicts high-risk components using XGBoost and supports change-impact analysis.",
+    "Provides RAG-based LLM explanations grounded in the repository's code and history."
+  ],
+  "role": "Team project focused on codebase understanding and analysis—combining Tree-sitter parsing, Neo4j dependency/call graphs, Git churn analysis, XGBoost risk prediction, change-impact analysis, and RAG-based LLM explanations.",
+  "github": "https://github.com/omjadhav9641/CodeGenGuard",
+  "images": [
+    "/projects/codegenguard/images/0.png"
+  ],
+  "order": 2
+}

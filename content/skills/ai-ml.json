@@ -1,0 +1,10 @@
+{
+  "category": "AI & Machine Learning",
+  "order": 5,
+  "items": [
+    "LLMs",
+    "Retrieval-Augmented Generation (RAG)",
+    "XGBoost",
+    "NumPy"
+  ]
+}

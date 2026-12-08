@@ -1,0 +1,11 @@
+{
+  "category": "Programming Languages",
+  "order": 1,
+  "items": [
+    "Java",
+    "Python",
+    "C++ (C++17)",
+    "JavaScript",
+    "SQL"
+  ]
+}

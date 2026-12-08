@@ -1,0 +1,23 @@
+{
+  "title": "MiniDB",
+  "period": "C++17 · From Scratch",
+  "summary": "SQL database engine built from scratch in C++17 with no external libraries.",
+  "categories": [
+    "Systems"
+  ],
+  "tech": [
+    "C++17",
+    "B+ Tree",
+    "SQL parsing"
+  ],
+  "features": [
+    "Supports CREATE, INSERT, SELECT, DELETE, and DROP statements with comparison filters.",
+    "B+ tree primary-key index with node splitting and linked leaves.",
+    "Query planner choosing index lookup, range scan, or full scan alongside a recursive-descent SQL parser.",
+    "Atomic disk persistence; benchmarked at 568K ops/sec indexed lookup vs 772 ops/sec full scan on 100,000 rows (~700x)."
+  ],
+  "role": "Designed and implemented the complete SQL database engine from scratch in C++17 without external libraries—covering the recursive-descent SQL parser, B+ tree indexing, query planner, atomic disk persistence, and performance benchmarking.",
+  "github": "https://github.com/omjadhav9641/MiniDb",
+  "images": [],
+  "order": 4
+}
